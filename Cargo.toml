@@ -1,0 +1,10 @@
+[package]
+name = "base64-85"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+base64 = "0.22.1"
+base85 = "2.0.0"
+clap = { version = "4.5.51", features = ["derive"] }
